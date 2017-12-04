@@ -14,3 +14,16 @@
 12- per la creazione della testa unire dei bordi come in figura aggiungendo loop e raddrizzando le linee mediante i comandi scale "S" "X" e 0 per le linee verticali, "S" "Y" e 0 per le linee orizzontali. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/vite%2017.png)
 13- per la "croce" dove andrà ad inserirsi il cacciavite selezionare la croce centrale di facce ed estruderle con "E" verso il basso, successivamente premere "I" e ancora "E" per creare due livelli. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/vite%2019.png).
 14- una volta concluso, esportare il file in formato ".fbx" e importarlo su 3Ds Max, applicare Turbosmooth dalla finestra "modifica". 
+
+
+1- MODELLAZIONE PARTI LETTO. Creazione di un "box" con due loop come in figura. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%201.png)
+2- passare ad "editable poly" e aggiungere "turbosmooth", per rendere la forma di questo elemento molto più spigolosa aggiungere dei loop di supporto con il comando "swift loop" dalla finestra "edit".
+![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%203.png)
+![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%204.png)
+3- ottenendo un elemento tridimensionale simile alla testata del letto Male o di gambe posteriori o anteriori. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%205.png)
+
+1- FORI O SEMIFORI. Creare dei quadrati con "swift loop" sulla superficie sulla quale si intende creare il foro o il semaforo. Una volta creati, selezionare la voce "polygon" e la faccia interessata, cliccando sul comando "inset" ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%206.png)
+2- una volta dato l'ok al comando "inset" è necessario premere sul comando collapse e si creerà un vertice centrale al quadrato creato (centro delle diagonali). ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%207.png)
+3- Una volta selezionato il vertice centrale, premere sul comando "Chamfer" e si creerà un quadrato ulteriore, il quale verrà selezionato come faccia ed estruso all'interno col comando "extrude".![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%209.png)
+4- per sistemare la forma in quadrato è necessario scalare i 8 vertici creati con "scale" ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%2010.png)
+5- per dargli una forma circolare aggiungere loop di supporto. si otterrà un foro o un semaforo. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%2011.png).
