@@ -27,3 +27,8 @@
 3- Una volta selezionato il vertice centrale, premere sul comando "Chamfer" e si creerà un quadrato ulteriore, il quale verrà selezionato come faccia ed estruso all'interno col comando "extrude".![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%209.png)
 4- per sistemare la forma in quadrato è necessario scalare i 8 vertici creati con "scale" ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%2010.png)
 5- per dargli una forma circolare aggiungere loop di supporto. si otterrà un foro o un semaforo. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/tutorial%2011.png).
+
+1- MODELLAZIONE LATERALI DEL LETTO. creare un box secondo la forma del laterale del letto sovrastato da un altro box per creare una L rovesciata come in figura. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/laterali%201.png)
+![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/laterali%202.png)
+2- passare alla modalità "editable poly" e applicare turbosmooth e loop di supporto per creare una forma spigolosa come l'originale. Introdurre anche i buchi nella faccia interna del letto (verso le doghe) con la tecnica sopra indicata. ![](https://github.com/chiaravigano/labmod17_ex2/blob/master/img/tutorial/laterali%203.png)
+ 
